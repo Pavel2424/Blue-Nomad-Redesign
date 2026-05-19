@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="mk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blue Nomad Coffee Shop — Скопје</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script defer src="main.js"></script>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="#" class="nav-logo">Blue Nomad</a>
+  <ul class="nav-links">
+    <li><a href="#products">Продавница</a></li>
+    <li><a href="#story">За нас</a></li>
+    <li><a href="#locations">Локации</a></li>
+    <li><a href="#contact">Контакт</a></li>
+  </ul>
+  <a href="tel:078322122" class="nav-cta">078 322 122</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-left">
+    <p class="hero-eyebrow">Скопје, Македонија</p>
+    <h1 class="hero-title">
+      Специјалитет<br>
+      кафе &amp; капсули<br>
+      за <em>вистински</em><br>
+      уживатели
+    </h1>
+    <p class="hero-subtitle">
+      Dolce Gusto, Nespresso, Lavazza и уште многу повеќе — 
+      највисок квалитет по најдобри цени во Македонија, со бесплатна достава.
+    </p>
+    <div class="hero-actions">
+      <a href="#products" class="btn-primary">Погледни каталог</a>
+      <a href="#locations" class="btn-ghost">
+        Најди продавница
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M3 8h10M9 4l4 4-4 4"/>
+        </svg>
+      </a>
+    </div>
+  </div>
+
+  <div class="hero-right">
+    <div class="hero-img-wrap">
+      <svg class="hero-art" viewBox="0 0 600 700" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="300" cy="350" r="250" stroke="#C4843A" stroke-width="0.5"/>
+        <circle cx="300" cy="350" r="180" stroke="#C4843A" stroke-width="0.5"/>
+        <circle cx="300" cy="350" r="110" stroke="#C4843A" stroke-width="0.5"/>
+        <line x1="50" y1="350" x2="550" y2="350" stroke="#C4843A" stroke-width="0.3"/>
+        <line x1="300" y1="100" x2="300" y2="600" stroke="#C4843A" stroke-width="0.3"/>
+      </svg>
+      <div class="hero-photo-placeholder">
+        <p class="photo-label">Фотографија<br>на кафе производи</p>
+      </div>
+      <div class="hero-badge">
+        <span class="hero-badge-inner">☕</span>
+        <span class="hero-badge-label">Бесплатна достава</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-scroll">
+    <div class="scroll-line"></div>
+    <span>Скролај</span>
+  </div>
+</section>
+
+<!-- BRAND STRIP -->
+<div class="brand-strip">
+  <span class="brand-strip-label">Официјален дистрибутер:</span>
+  <div class="brand-strip-logos">
+    <span class="brand-pill">Dolce Gusto</span>
+    <span class="brand-pill">Nespresso</span>
+    <span class="brand-pill">Lavazza</span>
+    <span class="brand-pill">illy</span>
+    <span class="brand-pill">Gimoka</span>
+    <span class="brand-pill">Carraro 1927</span>
+    <span class="brand-pill">Senseo</span>
+  </div>
+</div>
+
+<!-- PRODUCTS -->
+<section class="products-section" id="products">
+  <div class="products-header">
+    <div>
+      <p class="section-label">Нашите производи</p>
+      <h2 class="products-title">Капсули за секој<br><em>вкус и уред</em></h2>
+    </div>
+    <a href="#contact" class="products-link">Нарачај сега →</a>
+  </div>
+
+  <div class="products-grid">
+    <div class="product-card">
+      <p class="product-brand">Dolce Gusto</p>
+      <h3 class="product-name">Nescafé<br>Капсули</h3>
+      <p class="product-desc">Широк асортиман — еспресо, лате, капучино, чоколадо. Компатибилни со сите Dolce Gusto машини.</p>
+      <span class="product-tag">Бестселер</span>
+      <span class="product-icon">☕</span>
+    </div>
+    <div class="product-card">
+      <p class="product-brand">Nespresso</p>
+      <h3 class="product-name">OriginalLine<br>Капсули</h3>
+      <p class="product-desc">Италијански мешавини со интензивна арома. Gimoka, Carraro 1927, Cortese и уште многу.</p>
+      <span class="product-tag">Ново</span>
+      <span class="product-icon">☕</span>
+    </div>
+    <div class="product-card">
+      <p class="product-brand">Lavazza</p>
+      <h3 class="product-name">A Modo Mio<br>& Espresso</h3>
+      <p class="product-desc">Автентичен италијански еспресо карактер, совршена крема, полн тела вкус.</p>
+      <span class="product-tag">Увозник</span>
+      <span class="product-icon">☕</span>
+    </div>
+    <div class="product-card">
+      <p class="product-brand">Кафе во зрно</p>
+      <h3 class="product-name">Еспресо &amp;<br>Вендинг кафе</h3>
+      <p class="product-desc">Свежо мелено, кафе во зрно и вендинг решенија за бизниси и угостителски објекти.</p>
+      <span class="product-tag">Б2Б</span>
+      <span class="product-icon">☕</span>
+    </div>
+  </div>
+</section>
+
+<!-- STORY -->
+<div class="story-section" id="story">
+  <div class="story-image-side">
+    <div class="story-image-decoration">
+      <p class="story-img-label">Наш простор<br>& атмосфера</p>
+    </div>
+  </div>
+  <div class="story-content-side">
+    <p class="section-label">Нашата приказна</p>
+    <h2 class="story-title">Страст кон<br><em>вистинско кафе</em><br>од 2015 година</h2>
+    <p class="story-text">Blue Nomad е специјализирана кафе продавница во Скопје, посветена на луѓето кои не прават компромис со квалитетот. Нудиме капсули за сите видови машини по најдобри цени во Македонија.</p>
+    <p class="story-text">Официјални увозници на Gimoka, Carraro 1927, Cortese, Toraldo, Don Carlos, Garibaldi, Bonini, Barbaro, Verzi и уште многу брендови — директно до вас.</p>
+    <div class="story-stats">
+      <div class="stat-block">
+        <div class="stat-number">2</div>
+        <div class="stat-label">Продавници во Скопје</div>
+      </div>
+      <div class="stat-block">
+        <div class="stat-number">15+</div>
+        <div class="stat-label">Бренда во понудата</div>
+      </div>
+      <div class="stat-block">
+        <div class="stat-number">100+</div>
+        <div class="stat-label">Вида капсули</div>
+      </div>
+      <div class="stat-block">
+        <div class="stat-number">∞</div>
+        <div class="stat-label">Задоволни муштерии</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- LOCATIONS -->
+<section class="locations-section" id="locations">
+  <div class="locations-header">
+    <p class="section-label">Каде нè најдете</p>
+    <h2 class="locations-title">Две <em>локации</em><br>во Скопје</h2>
+    <p class="locations-subtitle">Посетете нè лично или нарачајте онлајн — бесплатна достава на цела Македонија</p>
+  </div>
+  <div class="locations-grid">
+    <div class="location-card">
+      <span class="location-number">01</span>
+      <h3 class="location-name">Козле</h3>
+      <p class="location-address">Јуриј Гагарин 6, бр.12<br>Козле под Жданец, Скопје</p>
+      <div class="location-hours">
+        <div class="hours-row">
+          <span class="hours-day">Понеделник — Петок</span>
+          <span>08:30 — 16:30</span>
+        </div>
+        <div class="hours-row">
+          <span class="hours-day">Сабота</span>
+          <span>10:00 — 14:00</span>
+        </div>
+        <div class="hours-row">
+          <span class="hours-day">Недела</span>
+          <span class="hours-closed">Затворено</span>
+        </div>
+      </div>
+      <a href="https://maps.google.com" class="location-link" target="_blank">
+        Насоки на картата
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M3 8h10M9 4l4 4-4 4"/>
+        </svg>
+      </a>
+    </div>
+    <div class="location-card">
+      <span class="location-number">02</span>
+      <h3 class="location-name">Рамстор Мол</h3>
+      <p class="location-address">Рамстор Мол, наспроти Lacoste<br>Центар, Скопје</p>
+      <div class="location-hours">
+        <div class="hours-row">
+          <span class="hours-day">Понеделник — Недела</span>
+          <span>10:00 — 22:00</span>
+        </div>
+      </div>
+      <a href="https://www.google.com/maps/dir/?api=1&destination=Ramstore+mall" class="location-link" target="_blank">
+        Насоки на картата
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M3 8h10M9 4l4 4-4 4"/>
+        </svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+  <span class="cta-bg-text">Кафе</span>
+  <p class="section-label cta-label">Нарачај онлајн</p>
+  <h2 class="cta-title">Бесплатна достава<br>до <em>вашата врата</em></h2>
+  <p class="cta-desc">
+    Нарачајте ги вашите омилени капсули и ние ќе ви ги испратиме до дома — 
+    без надомест за карго на цела Македонија.
+  </p>
+  <div class="cta-actions">
+    <a href="tel:078322122" class="btn-primary">Јавете се сега</a>
+    <a href="https://instagram.com/bluenomad_macedonia" class="btn-outline" target="_blank">Instagram продавница</a>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<div class="contact-section" id="contact">
+  <div class="contact-left">
+    <p class="section-label">Контакт</p>
+    <h2 class="contact-title">Испратете ни<br><em>порака</em></h2>
+    <p class="contact-text">Имате прашање за производ, цена или достава? Одговараме брзо — преку Viber, телефон или формата подолу.</p>
+    <form id="contact-form" class="contact-form">
+      <div class="contact-form-grid">
+        <div class="form-field">
+          <label>Ime</label>
+          <input type="text" placeholder="Вашето ime">
+        </div>
+        <div class="form-field">
+          <label>Телефон</label>
+          <input type="tel" placeholder="07x xxx xxx">
+        </div>
+      </div>
+      <div class="form-field">
+        <label>Тема</label>
+        <select>
+          <option>Нарачка / Достава</option>
+          <option>Прашање за производ</option>
+          <option>Б2Б / Вендинг</option>
+          <option>Друго</option>
+        </select>
+      </div>
+      <div class="form-field">
+        <label>Порака</label>
+        <textarea placeholder="Опишете ни ја вашата потреба..."></textarea>
+      </div>
+      <button type="submit" class="form-submit">Испрати порака</button>
+    </form>
+  </div>
+  <div class="contact-right">
+    <div class="contact-info-item">
+      <div class="contact-info-icon">
+        <svg viewBox="0 0 16 16"><path d="M3 3h10v10H3z" stroke-linejoin="round"/><path d="M3 5l5 4 5-4"/></svg>
+      </div>
+      <div>
+        <p class="contact-info-label">Телефон / Viber</p>
+        <p class="contact-info-value"><a href="tel:078322122">078 322 122</a></p>
+      </div>
+    </div>
+    <div class="contact-info-item">
+      <div class="contact-info-icon">
+        <svg viewBox="0 0 16 16"><path d="M8 2C5.5 2 3.5 4 3.5 6.5c0 3.5 4.5 7.5 4.5 7.5s4.5-4 4.5-7.5C12.5 4 10.5 2 8 2z"/><circle cx="8" cy="6.5" r="1.5"/></svg>
+      </div>
+      <div>
+        <p class="contact-info-label">Локации</p>
+        <p class="contact-info-value">Козле (Јуриј Гагарин 6)<br>Рамстор Мол, Центар</p>
+      </div>
+    </div>
+    <div class="contact-info-item">
+      <div class="contact-info-icon">
+        <svg viewBox="0 0 16 16"><circle cx="8" cy="8" r="5.5"/><path d="M8 5v3l2 1.5"/></svg>
+      </div>
+      <div>
+        <p class="contact-info-label">Работно време</p>
+        <p class="contact-info-value">Козле: Пон–Пет 08:30–16:30<br>Рамстор: Секој ден 10:00–22:00</p>
+      </div>
+    </div>
+    <div>
+      <p class="contact-info-label follow-label">Следете нè</p>
+      <div class="social-row">
+        <a href="https://instagram.com/bluenomad_macedonia" class="social-link" target="_blank" aria-label="Instagram">
+          <svg viewBox="0 0 16 16"><rect x="2" y="2" width="12" height="12" rx="3"/><circle cx="8" cy="8" r="3"/><circle cx="11.5" cy="4.5" r="0.8" fill="currentColor" stroke="none"/></svg>
+        </a>
+        <a href="https://www.facebook.com/BLUENAAMAD" class="social-link" target="_blank" aria-label="Facebook">
+          <svg viewBox="0 0 16 16"><path d="M10 3H8.5A1.5 1.5 0 007 4.5V6H5v2h2v6h2V8h1.5L11 6H9V4.5a.5.5 0 01.5-.5H10V3z"/></svg>
+        </a>
+        <a href="tel:078322122" class="social-link" aria-label="Viber">
+          <svg viewBox="0 0 16 16"><path d="M8 2C4.7 2 2 4.7 2 8a5.9 5.9 0 001 3.3L2 14l2.7-1A6 6 0 108 2z"/><path d="M6 6.5c0 2 1.5 3.5 3.5 3.5"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <span class="footer-logo">Blue Nomad Coffee Shop</span>
+  <ul class="footer-links">
+    <li><a href="#products">Продавница</a></li>
+    <li><a href="#locations">Локации</a></li>
+    <li><a href="#contact">Контакт</a></li>
+  </ul>
+  <span class="footer-copy">© 2026 Blue Nomad · Скопје, Македонија</span>
+</footer>
+
+</body>
+</html>
